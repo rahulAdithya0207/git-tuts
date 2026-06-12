@@ -1,0 +1,1 @@
+print("rahul adithya" + "going to have a peaceful life for atleast 70 years")
